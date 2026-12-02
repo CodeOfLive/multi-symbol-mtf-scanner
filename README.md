@@ -101,4 +101,4 @@ Mozilla Public License 2.0 — see [LICENSE](LICENSE).
 
 **Efekan Ömer Fidan**  
 Aspiring Quant Developer / Investment Analyst · Turkey  
-[LinkedIn](https://www.linkedin.com/in/efekan-%C3%B6mer-fidan-35371724b/) · [GitHub](https://github.com/CodeOfLive)
+[LinkedIn](https://www.linkedin.com/in/efekan-%C3%B6mer-fidan/) · [GitHub](https://github.com/CodeOfLive)
